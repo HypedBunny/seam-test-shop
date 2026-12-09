@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Test Shop</title>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+</head>
+<body>
+  <h1>Test Shop</h1>
+  <ul id="products"></ul>
+  <script>
+    $.getJSON("/api/products", (list) => list.forEach((p) => $("#products").append(`<li>${p.name}: ${p.price}</li>`)));
+  </script>
+</body>
+</html>

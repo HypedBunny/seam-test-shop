@@ -1,0 +1,14 @@
+{
+  "name": "seam-test-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny made-up web shop, used to test Seam (https://seam.amplify.app). Its old packages are on purpose.",
+  "license": "MIT",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "4.17.1",
+    "lodash": "4.17.11"
+  }
+}
